@@ -1,0 +1,5022 @@
+{
+"homes_1km": [
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 42901,
+"people": 71920,
+"lat": 40.7756,
+"lon": -73.95047,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 34207,
+"people": 52687,
+"lat": 40.74462,
+"lon": -73.97751,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 33769,
+"people": 54077,
+"lat": 40.77592,
+"lon": -73.98359,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 33585,
+"people": 52812,
+"lat": 40.76687,
+"lon": -73.95816,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Eixample)",
+"city": "Barcelona",
+"homes": 32930,
+"people": 66137,
+"lat": 41.37721968350893,
+"lon": 2.1605438850274004,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Gràcia)",
+"city": "Barcelona",
+"homes": 31372,
+"people": 58233,
+"lat": 41.4048153139367,
+"lon": 2.1675157167331394,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 31012,
+"people": 56607,
+"lat": 40.79139,
+"lon": -73.97254,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 29309,
+"people": 57509,
+"lat": 40.78468,
+"lon": -73.95004,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 29288,
+"people": 43943,
+"lat": 40.76418,
+"lon": -73.98977,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 28734,
+"people": 41574,
+"lat": 40.75901,
+"lon": -73.96557,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Sants-Montjuïc)",
+"city": "Barcelona",
+"homes": 28105,
+"people": 58111,
+"lat": 41.37507262635398,
+"lon": 2.1281023989348875,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Centro)",
+"city": "Madrid",
+"homes": 27769,
+"people": 48342,
+"lat": 40.40908414484609,
+"lon": -3.7024285950507747,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (18e)",
+"city": "Paris",
+"homes": 27768,
+"people": 49897,
+"lat": 48.89223941129342,
+"lon": 2.3429485535490473,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 27599,
+"people": 48405,
+"lat": 40.72833,
+"lon": -73.9839,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Arganzuela)",
+"city": "Madrid",
+"homes": 27568,
+"people": 52131,
+"lat": 40.399196219283894,
+"lon": -3.698790646601317,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Sant Martí)",
+"city": "Barcelona",
+"homes": 27403,
+"people": 52997,
+"lat": 41.409606771388646,
+"lon": 2.1810509350038894,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Chamberí)",
+"city": "Madrid",
+"homes": 27182,
+"people": 45247,
+"lat": 40.435158235586975,
+"lon": -3.7109529855331393,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 26894,
+"people": 40527,
+"lat": 40.73574,
+"lon": -74.0,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Centro)",
+"city": "Madrid",
+"homes": 26632,
+"people": 41499,
+"lat": 40.4252922263013,
+"lon": -3.703776025039217,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (17e)",
+"city": "Paris",
+"homes": 26557,
+"people": 49727,
+"lat": 48.89191811437184,
+"lon": 2.3251649175459206,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Eixample)",
+"city": "Barcelona",
+"homes": 26322,
+"people": 49857,
+"lat": 41.38403448528051,
+"lon": 2.1491301354383707,
+"nb": ""
+},
+{
+"country": "US",
+"where": "San Francisco, CA",
+"city": "San Francisco",
+"homes": 25979,
+"people": 39749,
+"lat": 37.7869,
+"lon": -122.41372,
+"nb": "Tenderloin / Lower Nob Hill"
+},
+{
+"country": "Spain",
+"where": "Orihuela",
+"city": "Orihuela",
+"homes": 25862,
+"people": 10612,
+"lat": 37.93140621922894,
+"lon": -0.7936926513121704,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Zaragoza",
+"city": "Zaragoza",
+"homes": 25724,
+"people": 49818,
+"lat": 41.65050935220941,
+"lon": -0.9020419168856202,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Gijón",
+"city": "Gijón",
+"homes": 25397,
+"people": 41862,
+"lat": 43.53542696432337,
+"lon": -5.654750100348305,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (20e)",
+"city": "Paris",
+"homes": 25176,
+"people": 56927,
+"lat": 48.872033329849344,
+"lon": 2.3776195574108696,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Hospitalet de Llobregat, L'",
+"city": "L'Hospitalet de Llobregat",
+"homes": 24477,
+"people": 63194,
+"lat": 41.371542655723395,
+"lon": 2.1063112779475675,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Salamanca)",
+"city": "Madrid",
+"homes": 24199,
+"people": 42202,
+"lat": 40.42907813796908,
+"lon": -3.6731637908999732,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (11e)",
+"city": "Paris",
+"homes": 23851,
+"people": 44538,
+"lat": 48.85961052894366,
+"lon": 2.380907255217981,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Tetuán)",
+"city": "Madrid",
+"homes": 23594,
+"people": 45235,
+"lat": 40.449629349893286,
+"lon": -3.7016713062857094,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Sant Andreu)",
+"city": "Barcelona",
+"homes": 23441,
+"people": 48988,
+"lat": 41.421214850606006,
+"lon": 2.18317205561296,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Gràcia)",
+"city": "Barcelona",
+"homes": 23423,
+"people": 40103,
+"lat": 41.40540480412275,
+"lon": 2.1544088465979105,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 23123,
+"people": 45990,
+"lat": 40.80032,
+"lon": -73.96601,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 23116,
+"people": 37898,
+"lat": 40.74657,
+"lon": -73.99904,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Les Corts)",
+"city": "Barcelona",
+"homes": 22997,
+"people": 44016,
+"lat": 41.383724502381234,
+"lon": 2.135956276604199,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (20e)",
+"city": "Paris",
+"homes": 22961,
+"people": 47809,
+"lat": 48.8714521733174,
+"lon": 2.3955338496662866,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 22786,
+"people": 38386,
+"lat": 40.70904,
+"lon": -74.00968,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (9e)",
+"city": "Paris",
+"homes": 22638,
+"people": 41940,
+"lat": 48.88141901747544,
+"lon": 2.343255489616872,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Santa Coloma de Gramenet",
+"city": "Santa Coloma de Gramenet",
+"homes": 22584,
+"people": 59102,
+"lat": 41.450255347143575,
+"lon": 2.217797742585755,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Chamartín)",
+"city": "Madrid",
+"homes": 22518,
+"people": 43442,
+"lat": 40.4444062956514,
+"lon": -3.670958325970388,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Torrevieja",
+"city": "Torrevieja",
+"homes": 22422,
+"people": 12230,
+"lat": 37.98122536880923,
+"lon": -0.6669686400913752,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Zaragoza",
+"city": "Zaragoza",
+"homes": 22387,
+"people": 41352,
+"lat": 41.64284557757394,
+"lon": -0.8770762541075696,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (15e)",
+"city": "Paris",
+"homes": 22039,
+"people": 40969,
+"lat": 48.84191715801639,
+"lon": 2.2945581001220043,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Bilbao",
+"city": "Bilbao",
+"homes": 21941,
+"people": 45381,
+"lat": 43.25287261697833,
+"lon": -2.9149966837143846,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Coruña, A",
+"city": "Coruña, A",
+"homes": 21791,
+"people": 39764,
+"lat": 43.36043670779066,
+"lon": -8.414792519487193,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Alicante/Alacant",
+"city": "Alicante/Alacant",
+"homes": 21778,
+"people": 41570,
+"lat": 38.35850911109932,
+"lon": -0.47982037892824364,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Bilbao",
+"city": "Bilbao",
+"homes": 21725,
+"people": 44691,
+"lat": 43.259192822372775,
+"lon": -2.9420932012289875,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "València",
+"city": "València",
+"homes": 21712,
+"people": 39448,
+"lat": 39.46920147538577,
+"lon": -0.3495429272622789,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Ciutat Vella)",
+"city": "Barcelona",
+"homes": 21601,
+"people": 38006,
+"lat": 41.384542421991654,
+"lon": 2.177860026619441,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "València",
+"city": "València",
+"homes": 21552,
+"people": 41615,
+"lat": 39.46109406637782,
+"lon": -0.38936509848132894,
+"nb": ""
+}
+],
+"homes_2km": [
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 104400,
+"people": 175447,
+"lat": 40.77468,
+"lon": -73.95568,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 97445,
+"people": 158971,
+"lat": 40.74039,
+"lon": -73.98992,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Gràcia)",
+"city": "Barcelona",
+"homes": 95919,
+"people": 174285,
+"lat": 41.4048153139367,
+"lon": 2.1675157167331394,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Eixample)",
+"city": "Barcelona",
+"homes": 92545,
+"people": 175199,
+"lat": 41.38197287959238,
+"lon": 2.1549438682070208,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (18e)",
+"city": "Paris",
+"homes": 92031,
+"people": 173560,
+"lat": 48.889984546002324,
+"lon": 2.336439698418749,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Chamberí)",
+"city": "Madrid",
+"homes": 87188,
+"people": 142201,
+"lat": 40.42978927054526,
+"lon": -3.7050018263153555,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Arganzuela)",
+"city": "Madrid",
+"homes": 84258,
+"people": 156231,
+"lat": 40.40367188660318,
+"lon": -3.7035507985685387,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (20e)",
+"city": "Paris",
+"homes": 82526,
+"people": 177015,
+"lat": 48.871510980265064,
+"lon": 2.3831847335511513,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Sants-Montjuïc)",
+"city": "Barcelona",
+"homes": 79581,
+"people": 171657,
+"lat": 41.37512583854845,
+"lon": 2.126911350394765,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (15e)",
+"city": "Paris",
+"homes": 77977,
+"people": 143706,
+"lat": 48.84111722455967,
+"lon": 2.2960532987665703,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 77248,
+"people": 146578,
+"lat": 40.7216,
+"lon": -73.98726,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 76681,
+"people": 117177,
+"lat": 40.77184,
+"lon": -73.98119,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Zaragoza",
+"city": "Zaragoza",
+"homes": 75167,
+"people": 127852,
+"lat": 41.64743469158146,
+"lon": -0.88172861790664,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Sant Andreu)",
+"city": "Barcelona",
+"homes": 75100,
+"people": 158578,
+"lat": 41.424067520696134,
+"lon": 2.179811124315576,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (20e)",
+"city": "Paris",
+"homes": 71791,
+"people": 144554,
+"lat": 48.85088999465941,
+"lon": 2.3986984241945803,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Salamanca)",
+"city": "Madrid",
+"homes": 71373,
+"people": 126620,
+"lat": 40.42817041699635,
+"lon": -3.674333636494605,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Gijón",
+"city": "Gijón",
+"homes": 71116,
+"people": 120837,
+"lat": 43.53441249710648,
+"lon": -5.659655880118055,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Tetuán)",
+"city": "Madrid",
+"homes": 68534,
+"people": 129878,
+"lat": 40.455935243049005,
+"lon": -3.701736903054435,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Sarrià-Sant Gervasi)",
+"city": "Barcelona",
+"homes": 67123,
+"people": 125979,
+"lat": 41.40050325368314,
+"lon": 2.143259155075001,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "València",
+"city": "València",
+"homes": 66857,
+"people": 110961,
+"lat": 39.467264353365046,
+"lon": -0.38332291697997267,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Ciudad Lineal)",
+"city": "Madrid",
+"homes": 66209,
+"people": 135075,
+"lat": 40.43373051674281,
+"lon": -3.6472723203700532,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (10e)",
+"city": "Paris",
+"homes": 66106,
+"people": 130330,
+"lat": 48.872332046247884,
+"lon": 2.3556343893897553,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 64843,
+"people": 123689,
+"lat": 40.79557,
+"lon": -73.96505,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Santa Coloma de Gramenet",
+"city": "Santa Coloma de Gramenet",
+"homes": 64803,
+"people": 161838,
+"lat": 41.44571605605171,
+"lon": 2.218629579905837,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (13e)",
+"city": "Paris",
+"homes": 64525,
+"people": 132957,
+"lat": 48.829142709293365,
+"lon": 2.3582028245609545,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 64423,
+"people": 141011,
+"lat": 40.81869,
+"lon": -73.9454,
+"nb": ""
+},
+{
+"country": "US",
+"where": "San Francisco, CA",
+"city": "San Francisco",
+"homes": 61668,
+"people": 98366,
+"lat": 37.78641,
+"lon": -122.41593,
+"nb": "Tenderloin / Nob Hill / Polk Gulch"
+},
+{
+"country": "Spain",
+"where": "Zaragoza",
+"city": "Zaragoza",
+"homes": 61498,
+"people": 119446,
+"lat": 41.64697456096953,
+"lon": -0.9057589332716293,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 60816,
+"people": 89955,
+"lat": 40.75732,
+"lon": -73.96118,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Coruña, A",
+"city": "Coruña, A",
+"homes": 60631,
+"people": 106615,
+"lat": 43.361449792815634,
+"lon": -8.4124152586465,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (14e)",
+"city": "Paris",
+"homes": 60579,
+"people": 115762,
+"lat": 48.834947235278314,
+"lon": 2.324420501567112,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Chicago, IL",
+"city": "Chicago",
+"homes": 60420,
+"people": 79839,
+"lat": 41.89356,
+"lon": -87.62644,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "València",
+"city": "València",
+"homes": 59793,
+"people": 115045,
+"lat": 39.46819534281626,
+"lon": -0.3449319119933732,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Bilbao",
+"city": "Bilbao",
+"homes": 59213,
+"people": 122610,
+"lat": 43.2582897538826,
+"lon": -2.937165891765988,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Ciutat Vella)",
+"city": "Barcelona",
+"homes": 57468,
+"people": 104592,
+"lat": 41.38628282874414,
+"lon": 2.1791939089179064,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "València",
+"city": "València",
+"homes": 57171,
+"people": 118143,
+"lat": 39.48968877947383,
+"lon": -0.3789939926441302,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Hospitalet de Llobregat, L'",
+"city": "L'Hospitalet de Llobregat",
+"homes": 56679,
+"people": 139509,
+"lat": 41.36721562452262,
+"lon": 2.1023867583267752,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Nou Barris)",
+"city": "Barcelona",
+"homes": 56501,
+"people": 125044,
+"lat": 41.44200889407902,
+"lon": 2.1812414789309824,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Retiro)",
+"city": "Madrid",
+"homes": 56348,
+"people": 119091,
+"lat": 40.40026452398098,
+"lon": -3.67051988176941,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (17e)",
+"city": "Paris",
+"homes": 55512,
+"people": 119226,
+"lat": 48.88627985686658,
+"lon": 2.295864218195393,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Carabanchel)",
+"city": "Madrid",
+"homes": 54506,
+"people": 127473,
+"lat": 40.38636535514888,
+"lon": -3.7340029793245293,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Salamanca",
+"city": "Salamanca",
+"homes": 53633,
+"people": 79359,
+"lat": 40.97149414432913,
+"lon": -5.659787900683493,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Oviedo",
+"city": "Oviedo",
+"homes": 53565,
+"people": 85664,
+"lat": 43.361402547031055,
+"lon": -5.8519956870541865,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Albacete",
+"city": "Albacete",
+"homes": 53560,
+"people": 107345,
+"lat": 38.99374320000137,
+"lon": -1.8602847887372425,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Alicante/Alacant",
+"city": "Alicante/Alacant",
+"homes": 53395,
+"people": 95609,
+"lat": 38.354130108799545,
+"lon": -0.4856935484925855,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Sant Martí)",
+"city": "Barcelona",
+"homes": 53324,
+"people": 110185,
+"lat": 41.405533821314464,
+"lon": 2.1914885814291267,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Sevilla",
+"city": "Sevilla",
+"homes": 53189,
+"people": 100398,
+"lat": 37.40252535144916,
+"lon": -5.981401818818802,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Elche/Elx",
+"city": "Elche/Elx",
+"homes": 52455,
+"people": 119351,
+"lat": 38.26766047896225,
+"lon": -0.7069765652328489,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Málaga",
+"city": "Málaga",
+"homes": 52425,
+"people": 92386,
+"lat": 36.72030481638301,
+"lon": -4.431073709628581,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Palma",
+"city": "Palma",
+"homes": 52393,
+"people": 122364,
+"lat": 39.5758368066281,
+"lon": 2.6581192487969747,
+"nb": ""
+}
+],
+"homes_3km": [
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 198919,
+"people": 324540,
+"lat": 40.73865,
+"lon": -73.99047,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 191861,
+"people": 316042,
+"lat": 40.77653,
+"lon": -73.96617,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Eixample)",
+"city": "Barcelona",
+"homes": 180388,
+"people": 318265,
+"lat": 41.39241685535694,
+"lon": 2.162944402075732,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (20e)",
+"city": "Paris",
+"homes": 176394,
+"people": 361513,
+"lat": 48.86374360097848,
+"lon": 2.3884952402892674,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Horta-Guinardó)",
+"city": "Barcelona",
+"homes": 168092,
+"people": 346730,
+"lat": 41.4189539116823,
+"lon": 2.1734234950128095,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (18e)",
+"city": "Paris",
+"homes": 160979,
+"people": 316047,
+"lat": 48.88542155281685,
+"lon": 2.3357765485142097,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Arganzuela)",
+"city": "Madrid",
+"homes": 144689,
+"people": 279138,
+"lat": 40.40004692657842,
+"lon": -3.70704827257105,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Sants-Montjuïc)",
+"city": "Barcelona",
+"homes": 144655,
+"people": 319366,
+"lat": 41.373384727499314,
+"lon": 2.125579066090638,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Salamanca)",
+"city": "Madrid",
+"homes": 142190,
+"people": 246272,
+"lat": 40.43439999058708,
+"lon": -3.687364918945665,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (15e)",
+"city": "Paris",
+"homes": 141699,
+"people": 268931,
+"lat": 48.838292554106,
+"lon": 2.3074567016825642,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Zaragoza",
+"city": "Zaragoza",
+"homes": 139897,
+"people": 250131,
+"lat": 41.64844526708734,
+"lon": -0.8876994415355238,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 128980,
+"people": 281422,
+"lat": 40.80174,
+"lon": -73.95325,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "València",
+"city": "València",
+"homes": 128776,
+"people": 229814,
+"lat": 39.46535943121024,
+"lon": -0.37874525977539725,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Bronx, New York City",
+"city": "New York",
+"homes": 116459,
+"people": 313667,
+"lat": 40.84267,
+"lon": -73.92547,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Ciudad Lineal)",
+"city": "Madrid",
+"homes": 112521,
+"people": 229560,
+"lat": 40.43550572551225,
+"lon": -3.6520054445772527,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Tetuán)",
+"city": "Madrid",
+"homes": 112217,
+"people": 225239,
+"lat": 40.464943649718705,
+"lon": -3.7018306486936705,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Puente de Vallecas)",
+"city": "Madrid",
+"homes": 111574,
+"people": 250455,
+"lat": 40.39493380987278,
+"lon": -3.6575055163487256,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 109913,
+"people": 208655,
+"lat": 40.71261,
+"lon": -73.99871,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (13e)",
+"city": "Paris",
+"homes": 108434,
+"people": 216923,
+"lat": 48.83314644224542,
+"lon": 2.3507333357109683,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Bilbao",
+"city": "Bilbao",
+"homes": 108144,
+"people": 222863,
+"lat": 43.25828545466629,
+"lon": -2.9297736488989856,
+"nb": ""
+},
+{
+"country": "US",
+"where": "San Francisco, CA",
+"city": "San Francisco",
+"homes": 105741,
+"people": 174031,
+"lat": 37.78849,
+"lon": -122.41909,
+"nb": "Tenderloin, Nob Hill, Chinatown, Polk Gulch, Civic Center"
+},
+{
+"country": "Spain",
+"where": "Badalona",
+"city": "Badalona",
+"homes": 104016,
+"people": 258783,
+"lat": 41.44476480885828,
+"lon": 2.219749656252518,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (19e)",
+"city": "Paris",
+"homes": 102318,
+"people": 247216,
+"lat": 48.890098648272605,
+"lon": 2.3775731334091796,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Gijón",
+"city": "Gijón",
+"homes": 102156,
+"people": 182064,
+"lat": 43.52892939464896,
+"lon": -5.663127166034153,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Brooklyn, New York City",
+"city": "New York",
+"homes": 99733,
+"people": 210228,
+"lat": 40.68181,
+"lon": -73.96421,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Levallois-Perret",
+"city": "Levallois-Perret",
+"homes": 98940,
+"people": 213554,
+"lat": 48.89154898797441,
+"lon": 2.293669732857446,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Sevilla",
+"city": "Sevilla",
+"homes": 95184,
+"people": 173582,
+"lat": 37.39799608028947,
+"lon": -5.982351639035984,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Chicago, IL",
+"city": "Chicago",
+"homes": 94674,
+"people": 129390,
+"lat": 41.89743,
+"lon": -87.63086,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Málaga",
+"city": "Málaga",
+"homes": 94586,
+"people": 187320,
+"lat": 36.720237378087695,
+"lon": -4.436670996508317,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Valladolid",
+"city": "Valladolid",
+"homes": 93471,
+"people": 161714,
+"lat": 41.64948031586381,
+"lon": -4.726869746174897,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Latina)",
+"city": "Madrid",
+"homes": 93287,
+"people": 209499,
+"lat": 40.39531358003989,
+"lon": -3.7435267023203904,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Queens, New York City",
+"city": "New York",
+"homes": 92640,
+"people": 282824,
+"lat": 40.74734,
+"lon": -73.87331,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "València",
+"city": "València",
+"homes": 92030,
+"people": 173318,
+"lat": 39.46906889747329,
+"lon": -0.34373637163730714,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Coruña, A",
+"city": "Coruña, A",
+"homes": 91168,
+"people": 158617,
+"lat": 43.36437226263761,
+"lon": -8.40774035233271,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Brooklyn, New York City",
+"city": "New York",
+"homes": 91050,
+"people": 221242,
+"lat": 40.69128,
+"lon": -73.92433,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Alicante/Alacant",
+"city": "Alicante/Alacant",
+"homes": 89394,
+"people": 163790,
+"lat": 38.35332778297526,
+"lon": -0.49029828910704226,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Lyon (3e)",
+"city": "Lyon",
+"homes": 89030,
+"people": 178062,
+"lat": 45.7621370556585,
+"lon": 4.863179160370567,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Marseille (1er)",
+"city": "Marseille",
+"homes": 87519,
+"people": 176496,
+"lat": 43.29842192140186,
+"lon": 5.386687272056562,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Palma",
+"city": "Palma",
+"homes": 85612,
+"people": 199175,
+"lat": 39.57880961751015,
+"lon": 2.652545138004303,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Bronx, New York City",
+"city": "New York",
+"homes": 84939,
+"people": 238682,
+"lat": 40.86588,
+"lon": -73.8959,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "València",
+"city": "València",
+"homes": 84556,
+"people": 173558,
+"lat": 39.4932630246963,
+"lon": -0.3776969642999157,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Oviedo",
+"city": "Oviedo",
+"homes": 82644,
+"people": 137784,
+"lat": 43.36320121580695,
+"lon": -5.852080012733549,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Brooklyn, New York City",
+"city": "New York",
+"homes": 82583,
+"people": 207351,
+"lat": 40.65127,
+"lon": -73.94685,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Hospitalet de Llobregat, L'",
+"city": "L'Hospitalet de Llobregat",
+"homes": 81196,
+"people": 193894,
+"lat": 41.36331122558689,
+"lon": 2.0889356349900656,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (12e)",
+"city": "Paris",
+"homes": 80126,
+"people": 160245,
+"lat": 48.83593675530126,
+"lon": 2.391406832209785,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Sant Martí)",
+"city": "Barcelona",
+"homes": 79806,
+"people": 175073,
+"lat": 41.41195418707448,
+"lon": 2.2087437559549024,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Philadelphia, PA",
+"city": "Philadelphia",
+"homes": 79569,
+"people": 135981,
+"lat": 39.93886,
+"lon": -75.16474,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Queens, New York City",
+"city": "New York",
+"homes": 78677,
+"people": 159632,
+"lat": 40.75597,
+"lon": -73.92224,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (16e)",
+"city": "Paris",
+"homes": 77983,
+"people": 158798,
+"lat": 48.845303662052494,
+"lon": 2.2652466838311756,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Nice",
+"city": "Nice",
+"homes": 77432,
+"people": 149948,
+"lat": 43.70999970754084,
+"lon": 7.270166046199797,
+"nb": ""
+}
+],
+"people_1km": [
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 42901,
+"people": 71920,
+"lat": 40.7756,
+"lon": -73.95047,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Eixample)",
+"city": "Barcelona",
+"homes": 32511,
+"people": 66487,
+"lat": 41.37705895921849,
+"lon": 2.1641169463457377,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Hospitalet de Llobregat, L'",
+"city": "L'Hospitalet de Llobregat",
+"homes": 24477,
+"people": 63194,
+"lat": 41.371542655723395,
+"lon": 2.1063112779475675,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Hospitalet de Llobregat, L'",
+"city": "L'Hospitalet de Llobregat",
+"homes": 26957,
+"people": 60694,
+"lat": 41.373491083856415,
+"lon": 2.1231970179640847,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Santa Coloma de Gramenet",
+"city": "Santa Coloma de Gramenet",
+"homes": 22584,
+"people": 59102,
+"lat": 41.450255347143575,
+"lon": 2.217797742585755,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Gràcia)",
+"city": "Barcelona",
+"homes": 31372,
+"people": 58233,
+"lat": 41.4048153139367,
+"lon": 2.1675157167331394,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 29309,
+"people": 57509,
+"lat": 40.78468,
+"lon": -73.95004,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (11e)",
+"city": "Paris",
+"homes": 25176,
+"people": 56927,
+"lat": 48.87104640675215,
+"lon": 2.3764007564036076,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 31012,
+"people": 56607,
+"lat": 40.79139,
+"lon": -73.97254,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 33769,
+"people": 54077,
+"lat": 40.77592,
+"lon": -73.98359,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Sant Martí)",
+"city": "Barcelona",
+"homes": 27403,
+"people": 52997,
+"lat": 41.409606771388646,
+"lon": 2.1810509350038894,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 33585,
+"people": 52812,
+"lat": 40.76687,
+"lon": -73.95816,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 34207,
+"people": 52687,
+"lat": 40.74462,
+"lon": -73.97751,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (19e)",
+"city": "Paris",
+"homes": 20146,
+"people": 52347,
+"lat": 48.89089965864905,
+"lon": 2.3760777383166505,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Arganzuela)",
+"city": "Madrid",
+"homes": 27568,
+"people": 52131,
+"lat": 40.399196219283894,
+"lon": -3.698790646601317,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (18e)",
+"city": "Paris",
+"homes": 26317,
+"people": 51267,
+"lat": 48.89082490487976,
+"lon": 2.3486550211812074,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Bronx, New York City",
+"city": "New York",
+"homes": 17515,
+"people": 50439,
+"lat": 40.83368,
+"lon": -73.91601,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (17e)",
+"city": "Paris",
+"homes": 26335,
+"people": 50401,
+"lat": 48.89290558370857,
+"lon": 2.3263831922954754,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Bronx, New York City",
+"city": "New York",
+"homes": 16729,
+"people": 50298,
+"lat": 40.85608,
+"lon": -73.90272,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Alcorcón",
+"city": "Alcorcón",
+"homes": 20939,
+"people": 49919,
+"lat": 40.34610066686337,
+"lon": -3.8265857689490557,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Eixample)",
+"city": "Barcelona",
+"homes": 26322,
+"people": 49857,
+"lat": 41.38403448528051,
+"lon": 2.1491301354383707,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Zaragoza",
+"city": "Zaragoza",
+"homes": 25453,
+"people": 49845,
+"lat": 41.65140946887511,
+"lon": -0.9020126986706568,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Badalona",
+"city": "Badalona",
+"homes": 19136,
+"people": 49413,
+"lat": 41.436637469737725,
+"lon": 2.220293001053039,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 27354,
+"people": 49104,
+"lat": 40.73461,
+"lon": -73.98314,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Sant Andreu)",
+"city": "Barcelona",
+"homes": 23441,
+"people": 48988,
+"lat": 41.421214850606006,
+"lon": 2.18317205561296,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Centro)",
+"city": "Madrid",
+"homes": 27769,
+"people": 48342,
+"lat": 40.40908414484609,
+"lon": -3.7024285950507747,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Nou Barris)",
+"city": "Barcelona",
+"homes": 20978,
+"people": 48232,
+"lat": 41.431566772602814,
+"lon": 2.1732312038992503,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (20e)",
+"city": "Paris",
+"homes": 21805,
+"people": 47909,
+"lat": 48.87413417485478,
+"lon": 2.3951208346464865,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Queens, New York City",
+"city": "New York",
+"homes": 14521,
+"people": 47703,
+"lat": 40.74948,
+"lon": -73.87509,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 20752,
+"people": 47645,
+"lat": 40.8267,
+"lon": -73.94409,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Les Corts)",
+"city": "Barcelona",
+"homes": 24414,
+"people": 47638,
+"lat": 41.382090083679124,
+"lon": 2.1322412329602947,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 19843,
+"people": 47119,
+"lat": 40.85406,
+"lon": -73.93293,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 23601,
+"people": 47030,
+"lat": 40.72231,
+"lon": -73.98089,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Puente de Vallecas)",
+"city": "Madrid",
+"homes": 20493,
+"people": 46923,
+"lat": 40.393999302527746,
+"lon": -3.663387928928235,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Málaga",
+"city": "Málaga",
+"homes": 20099,
+"people": 46881,
+"lat": 36.6984457070079,
+"lon": -4.44969797849688,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Nou Barris)",
+"city": "Barcelona",
+"homes": 21121,
+"people": 46729,
+"lat": 41.443910686164436,
+"lon": 2.179000173795121,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (20e)",
+"city": "Paris",
+"homes": 20834,
+"people": 46146,
+"lat": 48.85483666184902,
+"lon": 2.4035738047963324,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 23059,
+"people": 46049,
+"lat": 40.79945,
+"lon": -73.96629,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Brooklyn, New York City",
+"city": "New York",
+"homes": 13326,
+"people": 45615,
+"lat": 40.64267,
+"lon": -74.00731,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Tetuán)",
+"city": "Madrid",
+"homes": 22903,
+"people": 45477,
+"lat": 40.45232471190714,
+"lon": -3.7028786592718776,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Bilbao",
+"city": "Bilbao",
+"homes": 21941,
+"people": 45381,
+"lat": 43.25287261697833,
+"lon": -2.9149966837143846,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Sants-Montjuïc)",
+"city": "Barcelona",
+"homes": 21481,
+"people": 45366,
+"lat": 41.37200837565133,
+"lon": 2.1362273668132334,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Chamberí)",
+"city": "Madrid",
+"homes": 27182,
+"people": 45247,
+"lat": 40.435158235586975,
+"lon": -3.7109529855331393,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Queens, New York City",
+"city": "New York",
+"homes": 18034,
+"people": 45048,
+"lat": 40.75727,
+"lon": -73.82584,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Bilbao",
+"city": "Bilbao",
+"homes": 21725,
+"people": 44691,
+"lat": 43.259192822372775,
+"lon": -2.9420932012289875,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (11e)",
+"city": "Paris",
+"homes": 23851,
+"people": 44538,
+"lat": 48.858716543748194,
+"lon": 2.381045128326177,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "València",
+"city": "València",
+"homes": 21523,
+"people": 44389,
+"lat": 39.465468526246404,
+"lon": -0.34387335134285785,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Bronx, New York City",
+"city": "New York",
+"homes": 15055,
+"people": 44311,
+"lat": 40.86608,
+"lon": -73.89707,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 21244,
+"people": 44221,
+"lat": 40.71506,
+"lon": -73.99179,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Bronx, New York City",
+"city": "New York",
+"homes": 15446,
+"people": 44122,
+"lat": 40.84822,
+"lon": -73.91015,
+"nb": ""
+}
+],
+"people_2km": [
+{
+"country": "Spain",
+"where": "Barcelona (Eixample)",
+"city": "Barcelona",
+"homes": 95685,
+"people": 182105,
+"lat": 41.40370350044556,
+"lon": 2.1722104232782087,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Hospitalet de Llobregat, L'",
+"city": "L'Hospitalet de Llobregat",
+"homes": 77219,
+"people": 180469,
+"lat": 41.36916470306262,
+"lon": 2.1192713021073386,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (20e)",
+"city": "Paris",
+"homes": 82526,
+"people": 177015,
+"lat": 48.87061699654816,
+"lon": 2.3833226159726286,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Eixample)",
+"city": "Barcelona",
+"homes": 91683,
+"people": 176006,
+"lat": 41.380178653239135,
+"lon": 2.154801798673865,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 104400,
+"people": 175447,
+"lat": 40.77468,
+"lon": -73.95568,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (18e)",
+"city": "Paris",
+"homes": 92031,
+"people": 173560,
+"lat": 48.88909063767034,
+"lon": 2.3365785039124742,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Santa Coloma de Gramenet",
+"city": "Santa Coloma de Gramenet",
+"homes": 64803,
+"people": 161838,
+"lat": 41.44571605605171,
+"lon": 2.218629579905837,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 95637,
+"people": 160959,
+"lat": 40.73824,
+"lon": -73.98814,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Sant Andreu)",
+"city": "Barcelona",
+"homes": 75100,
+"people": 158578,
+"lat": 41.424067520696134,
+"lon": 2.179811124315576,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Arganzuela)",
+"city": "Madrid",
+"homes": 84258,
+"people": 156231,
+"lat": 40.40367188660318,
+"lon": -3.7035507985685387,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Queens, New York City",
+"city": "New York",
+"homes": 49223,
+"people": 152219,
+"lat": 40.74862,
+"lon": -73.87536,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Bronx, New York City",
+"city": "New York",
+"homes": 51418,
+"people": 150104,
+"lat": 40.84169,
+"lon": -73.91469,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 74793,
+"people": 146594,
+"lat": 40.71899,
+"lon": -73.98809,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Bronx, New York City",
+"city": "New York",
+"homes": 49557,
+"people": 146251,
+"lat": 40.86154,
+"lon": -73.89728,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (15e)",
+"city": "Paris",
+"homes": 77884,
+"people": 144765,
+"lat": 48.84121114106682,
+"lon": 2.297409145847566,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (11e)",
+"city": "Paris",
+"homes": 71791,
+"people": 144554,
+"lat": 48.8499032949057,
+"lon": 2.39747969539385,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (19e)",
+"city": "Paris",
+"homes": 58518,
+"people": 142744,
+"lat": 48.887938806945634,
+"lon": 2.3724202653223396,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Chamberí)",
+"city": "Madrid",
+"homes": 86069,
+"people": 142570,
+"lat": 40.43159095993125,
+"lon": -3.705020641898345,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 64423,
+"people": 141011,
+"lat": 40.81869,
+"lon": -73.9454,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Ciudad Lineal)",
+"city": "Madrid",
+"homes": 66209,
+"people": 135075,
+"lat": 40.43373051674281,
+"lon": -3.6472723203700532,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 64007,
+"people": 134149,
+"lat": 40.79843,
+"lon": -73.96045,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Sarrià-Sant Gervasi)",
+"city": "Barcelona",
+"homes": 74611,
+"people": 133020,
+"lat": 41.4029809065192,
+"lon": 2.1482380405429287,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (13e)",
+"city": "Paris",
+"homes": 64525,
+"people": 132957,
+"lat": 48.82904953564834,
+"lon": 2.35684721027928,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Tetuán)",
+"city": "Madrid",
+"homes": 68534,
+"people": 129878,
+"lat": 40.455935243049005,
+"lon": -3.701736903054435,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Zaragoza",
+"city": "Zaragoza",
+"homes": 73921,
+"people": 129782,
+"lat": 41.643834268488426,
+"lon": -0.8818465957165547,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Carabanchel)",
+"city": "Madrid",
+"homes": 54506,
+"people": 127473,
+"lat": 40.38636535514888,
+"lon": -3.7340029793245293,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Salamanca)",
+"city": "Madrid",
+"homes": 70524,
+"people": 126984,
+"lat": 40.43087983964629,
+"lon": -3.673181756355941,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Brooklyn, New York City",
+"city": "New York",
+"homes": 36681,
+"people": 126054,
+"lat": 40.6367,
+"lon": -73.99937,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Nou Barris)",
+"city": "Barcelona",
+"homes": 56501,
+"people": 125044,
+"lat": 41.44200889407902,
+"lon": 2.1812414789309824,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "València",
+"city": "València",
+"homes": 64644,
+"people": 124956,
+"lat": 39.46569896010041,
+"lon": -0.39384200692554583,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Puente de Vallecas)",
+"city": "Madrid",
+"homes": 53787,
+"people": 124568,
+"lat": 40.390409361887095,
+"lon": -3.660996225092926,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (3e)",
+"city": "Paris",
+"homes": 64424,
+"people": 124449,
+"lat": 48.86875626938147,
+"lon": 2.3561878855707126,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Palma",
+"city": "Palma",
+"homes": 51757,
+"people": 123253,
+"lat": 39.577630097999425,
+"lon": 2.658265528777878,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Móstoles",
+"city": "Móstoles",
+"homes": 49558,
+"people": 123238,
+"lat": 40.3242054690591,
+"lon": -3.8639851114328723,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Bilbao",
+"city": "Bilbao",
+"homes": 59213,
+"people": 122610,
+"lat": 43.2582897538826,
+"lon": -2.937165891765988,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Gijón",
+"city": "Gijón",
+"homes": 68772,
+"people": 121203,
+"lat": 43.53081468425231,
+"lon": -5.659497663647204,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Bronx, New York City",
+"city": "New York",
+"homes": 45115,
+"people": 120436,
+"lat": 40.82182,
+"lon": -73.91116,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (17e)",
+"city": "Paris",
+"homes": 55466,
+"people": 120106,
+"lat": 48.88806755611692,
+"lon": 2.295585153512173,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Zaragoza",
+"city": "Zaragoza",
+"homes": 61498,
+"people": 119446,
+"lat": 41.64697456096953,
+"lon": -0.9057589332716293,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Elche/Elx",
+"city": "Elche/Elx",
+"homes": 52455,
+"people": 119351,
+"lat": 38.26766047896225,
+"lon": -0.7069765652328489,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Hospitalet de Llobregat, L'",
+"city": "L'Hospitalet de Llobregat",
+"homes": 49292,
+"people": 118827,
+"lat": 41.36753306760159,
+"lon": 2.0952409915545527,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Brooklyn, New York City",
+"city": "New York",
+"homes": 50660,
+"people": 118729,
+"lat": 40.71045,
+"lon": -73.95514,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "València",
+"city": "València",
+"homes": 57171,
+"people": 118143,
+"lat": 39.48968877947383,
+"lon": -0.3789939926441302,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 76681,
+"people": 117177,
+"lat": 40.77184,
+"lon": -73.98119,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Brooklyn, New York City",
+"city": "New York",
+"homes": 46498,
+"people": 116507,
+"lat": 40.64775,
+"lon": -73.95288,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "València",
+"city": "València",
+"homes": 59179,
+"people": 115325,
+"lat": 39.46549506161697,
+"lon": -0.3450345996833395,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Brooklyn, New York City",
+"city": "New York",
+"homes": 44360,
+"people": 112525,
+"lat": 40.69038,
+"lon": -73.95043,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Fuenlabrada",
+"city": "Fuenlabrada",
+"homes": 41428,
+"people": 110369,
+"lat": 40.289546042487665,
+"lon": -3.7976608816399007,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Sant Martí)",
+"city": "Barcelona",
+"homes": 50111,
+"people": 109956,
+"lat": 41.41391048112918,
+"lon": 2.205312651231481,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Brooklyn, New York City",
+"city": "New York",
+"homes": 45746,
+"people": 109205,
+"lat": 40.66751,
+"lon": -73.94539,
+"nb": ""
+}
+],
+"people_3km": [
+{
+"country": "France",
+"where": "Paris (20e)",
+"city": "Paris",
+"homes": 175711,
+"people": 362713,
+"lat": 48.86463759495094,
+"lon": 2.3883574804055994,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Horta-Guinardó)",
+"city": "Barcelona",
+"homes": 169801,
+"people": 347865,
+"lat": 41.418056830598694,
+"lon": 2.173352112008082,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 190095,
+"people": 330838,
+"lat": 40.78066,
+"lon": -73.96363,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 197647,
+"people": 325427,
+"lat": 40.73778,
+"lon": -73.99075,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Eixample)",
+"city": "Barcelona",
+"homes": 174471,
+"people": 324041,
+"lat": 41.386565440274154,
+"lon": 2.1529166844445697,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (18e)",
+"city": "Paris",
+"homes": 160979,
+"people": 316047,
+"lat": 48.88452764362364,
+"lon": 2.3359153465141516,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Bronx, New York City",
+"city": "New York",
+"homes": 115792,
+"people": 313772,
+"lat": 40.84247,
+"lon": -73.9243,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Hospitalet de Llobregat, L'",
+"city": "L'Hospitalet de Llobregat",
+"homes": 128194,
+"people": 297340,
+"lat": 41.36663249829981,
+"lon": 2.1154870332454325,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Arganzuela)",
+"city": "Madrid",
+"homes": 143909,
+"people": 284767,
+"lat": 40.39824522811963,
+"lon": -3.7070294238772985,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Queens, New York City",
+"city": "New York",
+"homes": 92119,
+"people": 283731,
+"lat": 40.748,
+"lon": -73.87187,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (15e)",
+"city": "Paris",
+"homes": 141699,
+"people": 268931,
+"lat": 48.837398667316485,
+"lon": 2.307595809695309,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Salamanca)",
+"city": "Madrid",
+"homes": 141356,
+"people": 267640,
+"lat": 40.43542506884945,
+"lon": -3.666152947318489,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 118877,
+"people": 261276,
+"lat": 40.80608,
+"lon": -73.95187,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Badalona",
+"city": "Badalona",
+"homes": 104016,
+"people": 258783,
+"lat": 41.44476480885828,
+"lon": 2.219749656252518,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Puente de Vallecas)",
+"city": "Madrid",
+"homes": 111574,
+"people": 250455,
+"lat": 40.39493380987278,
+"lon": -3.6575055163487256,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Zaragoza",
+"city": "Zaragoza",
+"homes": 139897,
+"people": 250131,
+"lat": 41.64844526708734,
+"lon": -0.8876994415355238,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Brooklyn, New York City",
+"city": "New York",
+"homes": 74946,
+"people": 241539,
+"lat": 40.63404,
+"lon": -74.00512,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Bronx, New York City",
+"city": "New York",
+"homes": 84833,
+"people": 239211,
+"lat": 40.86501,
+"lon": -73.89618,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Brooklyn, New York City",
+"city": "New York",
+"homes": 94181,
+"people": 238245,
+"lat": 40.69436,
+"lon": -73.9418,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "València",
+"city": "València",
+"homes": 128030,
+"people": 233923,
+"lat": 39.4655424976789,
+"lon": -0.38687424574010304,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Chamberí)",
+"city": "Madrid",
+"homes": 126031,
+"people": 231815,
+"lat": 40.44422429305428,
+"lon": -3.7016150969812176,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (19e)",
+"city": "Paris",
+"homes": 93548,
+"people": 230914,
+"lat": 48.89108555655503,
+"lon": 2.378792395244457,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Brooklyn, New York City",
+"city": "New York",
+"homes": 94022,
+"people": 228637,
+"lat": 40.66214,
+"lon": -73.94095,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Bilbao",
+"city": "Bilbao",
+"homes": 107870,
+"people": 222911,
+"lat": 43.25648451921249,
+"lon": -2.9297757184964572,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (13e)",
+"city": "Paris",
+"homes": 108027,
+"people": 217133,
+"lat": 48.833239691413354,
+"lon": 2.3520890517258235,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Levallois-Perret",
+"city": "Levallois-Perret",
+"homes": 98421,
+"people": 213623,
+"lat": 48.892442832548774,
+"lon": 2.2935301414251947,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Fuencarral-El Pardo)",
+"city": "Madrid",
+"homes": 102654,
+"people": 210771,
+"lat": 40.47122077671551,
+"lon": -3.7066145869744247,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Latina)",
+"city": "Madrid",
+"homes": 92769,
+"people": 210291,
+"lat": 40.3944127374191,
+"lon": -3.7435167932061506,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Bronx, New York City",
+"city": "New York",
+"homes": 76563,
+"people": 206471,
+"lat": 40.83103,
+"lon": -73.87497,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 106231,
+"people": 204652,
+"lat": 40.71134,
+"lon": -73.99666,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Brooklyn, New York City",
+"city": "New York",
+"homes": 72922,
+"people": 201136,
+"lat": 40.63918,
+"lon": -73.96665,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Palma",
+"city": "Palma",
+"homes": 85612,
+"people": 199175,
+"lat": 39.57880961751015,
+"lon": 2.652545138004303,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "València",
+"city": "València",
+"homes": 102637,
+"people": 196167,
+"lat": 39.469254425474865,
+"lon": -0.351865560244815,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Málaga",
+"city": "Málaga",
+"homes": 94586,
+"people": 187320,
+"lat": 36.720237378087695,
+"lon": -4.436670996508317,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Nou Barris)",
+"city": "Barcelona",
+"homes": 82455,
+"people": 183018,
+"lat": 41.444807755187384,
+"lon": 2.179071699438355,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Gijón",
+"city": "Gijón",
+"homes": 102156,
+"people": 182064,
+"lat": 43.52892939464896,
+"lon": -5.663127166034153,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Brooklyn, New York City",
+"city": "New York",
+"homes": 64705,
+"people": 181732,
+"lat": 40.60412,
+"lon": -73.99124,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Lyon (3e)",
+"city": "Lyon",
+"homes": 89030,
+"people": 178062,
+"lat": 45.761176454466835,
+"lon": 4.861982612734184,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Marseille (1er)",
+"city": "Marseille",
+"homes": 87519,
+"people": 176496,
+"lat": 43.29842192140186,
+"lon": 5.386687272056562,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Móstoles",
+"city": "Móstoles",
+"homes": 69917,
+"people": 175755,
+"lat": 40.32057573630593,
+"lon": -3.8674698764855857,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Sevilla",
+"city": "Sevilla",
+"homes": 94922,
+"people": 175603,
+"lat": 37.4007250346035,
+"lon": -5.981330430089628,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Sant Martí)",
+"city": "Barcelona",
+"homes": 79806,
+"people": 175073,
+"lat": 41.41195418707448,
+"lon": 2.2087437559549024,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (12e)",
+"city": "Paris",
+"homes": 87156,
+"people": 174628,
+"lat": 48.838373741227436,
+"lon": 2.4006230650931797,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Brooklyn, New York City",
+"city": "New York",
+"homes": 87827,
+"people": 174433,
+"lat": 40.68162,
+"lon": -73.98394,
+"nb": ""
+},
+{
+"country": "US",
+"where": "San Francisco, CA",
+"city": "San Francisco",
+"homes": 105741,
+"people": 174031,
+"lat": 37.78849,
+"lon": -122.41909,
+"nb": "Tenderloin, Nob Hill, Chinatown, Polk Gulch, Civic Center"
+},
+{
+"country": "US",
+"where": "Queens, New York City",
+"city": "New York",
+"homes": 71991,
+"people": 170740,
+"lat": 40.7533,
+"lon": -73.9071,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (San Blas-Canillejas)",
+"city": "Madrid",
+"homes": 74051,
+"people": 166379,
+"lat": 40.4338473828626,
+"lon": -3.6260514992005874,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Alicante/Alacant",
+"city": "Alicante/Alacant",
+"homes": 88879,
+"people": 165458,
+"lat": 38.355153004357476,
+"lon": -0.49137951951946485,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Queens, New York City",
+"city": "New York",
+"homes": 63542,
+"people": 164142,
+"lat": 40.69427,
+"lon": -73.90494,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Boulogne-Billancourt",
+"city": "Boulogne-Billancourt",
+"homes": 77544,
+"people": 163386,
+"lat": 48.83146866411277,
+"lon": 2.2482271341077347,
+"nb": ""
+}
+],
+"homes_5km": [
+{
+"country": "Spain",
+"where": "Barcelona (Eixample)",
+"city": "Barcelona",
+"homes": 435219,
+"people": 827124,
+"lat": 41.39279173489779,
+"lon": 2.154605236488636,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (10e)",
+"city": "Paris",
+"homes": 403780,
+"people": 840348,
+"lat": 48.87086046199475,
+"lon": 2.373687198001479,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Retiro)",
+"city": "Madrid",
+"homes": 373698,
+"people": 679250,
+"lat": 40.4172627920283,
+"lon": -3.690726597781953,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 373066,
+"people": 599443,
+"lat": 40.76384,
+"lon": -73.96958,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 301002,
+"people": 555628,
+"lat": 40.72045,
+"lon": -73.98332,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "València",
+"city": "València",
+"homes": 292918,
+"people": 554345,
+"lat": 39.47332934396671,
+"lon": -0.37263402102869225,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (15e)",
+"city": "Paris",
+"homes": 282748,
+"people": 552226,
+"lat": 48.8402678713198,
+"lon": 2.309890144027394,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Sant Andreu)",
+"city": "Barcelona",
+"homes": 281680,
+"people": 647065,
+"lat": 41.435925678511566,
+"lon": 2.1963089041910138,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Bronx, New York City",
+"city": "New York",
+"homes": 270338,
+"people": 719805,
+"lat": 40.83899,
+"lon": -73.91494,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (17e)",
+"city": "Paris",
+"homes": 250744,
+"people": 526622,
+"lat": 48.88764321014537,
+"lon": 2.302510231367144,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Zaragoza",
+"city": "Zaragoza",
+"homes": 247550,
+"people": 476840,
+"lat": 41.65024548430906,
+"lon": -0.8876406087127297,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Chamartín)",
+"city": "Madrid",
+"homes": 246104,
+"people": 501332,
+"lat": 40.462312137151294,
+"lon": -3.6900083387884197,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Brooklyn, New York City",
+"city": "New York",
+"homes": 242544,
+"people": 597639,
+"lat": 40.68634,
+"lon": -73.93266,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (13e)",
+"city": "Paris",
+"homes": 212080,
+"people": 446087,
+"lat": 48.826254150184326,
+"lon": 2.3819376365731855,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Ciudad Lineal)",
+"city": "Madrid",
+"homes": 193219,
+"people": 426928,
+"lat": 40.42030886556876,
+"lon": -3.630641020093063,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Sevilla",
+"city": "Sevilla",
+"homes": 190646,
+"people": 364174,
+"lat": 37.38910830015665,
+"lon": -5.977482111803554,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Lyon (3e)",
+"city": "Lyon",
+"homes": 186265,
+"people": 370652,
+"lat": 45.75817022378146,
+"lon": 4.855830767295038,
+"nb": ""
+},
+{
+"country": "US",
+"where": "San Francisco, CA",
+"city": "San Francisco",
+"homes": 185786,
+"people": 322992,
+"lat": 37.78146,
+"lon": -122.41949,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Latina)",
+"city": "Madrid",
+"homes": 183661,
+"people": 411396,
+"lat": 40.390771339640544,
+"lon": -3.749367946551577,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Brooklyn, New York City",
+"city": "New York",
+"homes": 182334,
+"people": 488622,
+"lat": 40.64705,
+"lon": -73.96969,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Queens, New York City",
+"city": "New York",
+"homes": 179160,
+"people": 504150,
+"lat": 40.73823,
+"lon": -73.87621,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "Islington, London",
+"city": "London",
+"homes": 166814,
+"people": 389523,
+"lat": 51.54555306507631,
+"lon": -0.08482418310191367,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Málaga",
+"city": "Málaga",
+"homes": 162268,
+"people": 333448,
+"lat": 36.71663257161088,
+"lon": -4.4366038552782285,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Esplugues de Llobregat",
+"city": "Esplugues de Llobregat",
+"homes": 161531,
+"people": 386886,
+"lat": 41.36853598620622,
+"lon": 2.092929194806523,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Brooklyn, New York City",
+"city": "New York",
+"homes": 158549,
+"people": 416704,
+"lat": 40.59944,
+"lon": -73.97247,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Marseille (5e)",
+"city": "Marseille",
+"homes": 156119,
+"people": 318603,
+"lat": 43.29487481459488,
+"lon": 5.388198041348093,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Chicago, IL",
+"city": "Chicago",
+"homes": 153509,
+"people": 228185,
+"lat": 41.88872,
+"lon": -87.64168,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Bilbao",
+"city": "Bilbao",
+"homes": 153431,
+"people": 318997,
+"lat": 43.263689007461906,
+"lon": -2.930999588268985,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "Southwark, London",
+"city": "London",
+"homes": 151424,
+"people": 348284,
+"lat": 51.48020930316949,
+"lon": -0.10340472801258295,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Usera)",
+"city": "Madrid",
+"homes": 149286,
+"people": 357833,
+"lat": 40.37224816273832,
+"lon": -3.6855550805630695,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Bronx, New York City",
+"city": "New York",
+"homes": 145063,
+"people": 373660,
+"lat": 40.87981,
+"lon": -73.88653,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "Westminster, London",
+"city": "London",
+"homes": 144507,
+"people": 324089,
+"lat": 51.53464179305311,
+"lon": -0.1905394734373508,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Philadelphia, PA",
+"city": "Philadelphia",
+"homes": 140687,
+"people": 260238,
+"lat": 39.94399,
+"lon": -75.17353,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Los Angeles, CA",
+"city": "Los Angeles",
+"homes": 138213,
+"people": 299708,
+"lat": 34.05716,
+"lon": -118.27892,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Montreuil",
+"city": "Montreuil",
+"homes": 137267,
+"people": 334114,
+"lat": 48.86485260507371,
+"lon": 2.44453015941378,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Valladolid",
+"city": "Valladolid",
+"homes": 135052,
+"people": 246017,
+"lat": 41.64485219630617,
+"lon": -4.735151402876894,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Alicante/Alacant",
+"city": "Alicante/Alacant",
+"homes": 134961,
+"people": 262814,
+"lat": 38.35520193837959,
+"lon": -0.4936663800934596,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Boulogne-Billancourt",
+"city": "Boulogne-Billancourt",
+"homes": 133825,
+"people": 288735,
+"lat": 48.83287810545933,
+"lon": 2.2425246358296733,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "Kensington and Chelsea, London",
+"city": "London",
+"homes": 133509,
+"people": 289762,
+"lat": 51.4778904587958,
+"lon": -0.18414582688935666,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Chicago, IL",
+"city": "Chicago",
+"homes": 131640,
+"people": 234613,
+"lat": 41.94868,
+"lon": -87.66809,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Gijón",
+"city": "Gijón",
+"homes": 131036,
+"people": 235176,
+"lat": 43.52864058636931,
+"lon": -5.675489045690812,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Edgewater, NJ",
+"city": "Edgewater",
+"homes": 130979,
+"people": 290952,
+"lat": 40.81235,
+"lon": -73.98497,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Nice",
+"city": "Nice",
+"homes": 130922,
+"people": 260827,
+"lat": 43.71350746154583,
+"lon": 7.266284700710407,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Palma",
+"city": "Palma",
+"homes": 129051,
+"people": 303454,
+"lat": 39.57953657608838,
+"lon": 2.6560943878064354,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Washington, DC",
+"city": "Washington DC",
+"homes": 127592,
+"people": 222490,
+"lat": 38.91412,
+"lon": -77.02135,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Coruña, A",
+"city": "Coruña, A",
+"homes": 126132,
+"people": 224940,
+"lat": 43.35821368895258,
+"lon": -8.404724262709692,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Jersey City, NJ",
+"city": "Jersey City",
+"homes": 125845,
+"people": 264421,
+"lat": 40.73539,
+"lon": -74.05545,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Courbevoie",
+"city": "Courbevoie",
+"homes": 123420,
+"people": 292728,
+"lat": 48.89991100065146,
+"lon": 2.2319872107055776,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Córdoba",
+"city": "Córdoba",
+"homes": 122911,
+"people": 254564,
+"lat": 37.88007623081209,
+"lon": -4.778412147167452,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Boston, MA",
+"city": "Boston",
+"homes": 122014,
+"people": 257717,
+"lat": 42.35084,
+"lon": -71.0911,
+"nb": ""
+}
+],
+"homes_10km": [
+{
+"country": "France",
+"where": "Paris (1er)",
+"city": "Paris",
+"homes": 1157895,
+"people": 2380991,
+"lat": 48.856909564050696,
+"lon": 2.3415712931486183,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Queens, New York City",
+"city": "New York",
+"homes": 991940,
+"people": 1918496,
+"lat": 40.73919,
+"lon": -73.94664,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Salamanca)",
+"city": "Madrid",
+"homes": 952734,
+"people": 1919304,
+"lat": 40.42449065954989,
+"lon": -3.6872640351807306,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Gràcia)",
+"city": "Barcelona",
+"homes": 914432,
+"people": 1897764,
+"lat": 41.40946171137732,
+"lon": 2.1642972905528906,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Brooklyn, New York City",
+"city": "New York",
+"homes": 681674,
+"people": 1751195,
+"lat": 40.64883,
+"lon": -73.95377,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Bronx, New York City",
+"city": "New York",
+"homes": 641824,
+"people": 1673498,
+"lat": 40.84355,
+"lon": -73.88884,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "Westminster, London",
+"city": "London",
+"homes": 533584,
+"people": 1186375,
+"lat": 51.511340619100736,
+"lon": -0.13814073470034946,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "València",
+"city": "València",
+"homes": 507695,
+"people": 1001318,
+"lat": 39.46636423182026,
+"lon": -0.3833566520135262,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Queens, New York City",
+"city": "New York",
+"homes": 414403,
+"people": 1181773,
+"lat": 40.71863,
+"lon": -73.83017,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Chicago, IL",
+"city": "Chicago",
+"homes": 405408,
+"people": 747478,
+"lat": 41.92442,
+"lon": -87.67405,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "Tower Hamlets, London",
+"city": "London",
+"homes": 386020,
+"people": 1027000,
+"lat": 51.51076318700141,
+"lon": 0.0059496444813544914,
+"nb": ""
+},
+{
+"country": "US",
+"where": "San Francisco, CA",
+"city": "San Francisco",
+"homes": 377349,
+"people": 806508,
+"lat": 37.75455,
+"lon": -122.43646,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Los Angeles, CA",
+"city": "Los Angeles",
+"homes": 366581,
+"people": 772703,
+"lat": 34.06716,
+"lon": -118.30997,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Rosny-sous-Bois",
+"city": "Rosny-sous-Bois",
+"homes": 350083,
+"people": 892002,
+"lat": 48.88413881529969,
+"lon": 2.4758617052127723,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Philadelphia, PA",
+"city": "Philadelphia",
+"homes": 348484,
+"people": 695147,
+"lat": 39.96477,
+"lon": -75.18861,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "Lambeth, London",
+"city": "London",
+"homes": 344566,
+"people": 854737,
+"lat": 51.4212899967383,
+"lon": -0.13029618170050283,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Lyon (3e)",
+"city": "Lyon",
+"homes": 343764,
+"people": 723180,
+"lat": 45.75361557731105,
+"lon": 4.8549739277570465,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Gennevilliers",
+"city": "Gennevilliers",
+"homes": 332398,
+"people": 839014,
+"lat": 48.944755066931506,
+"lon": 2.292216190687136,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Sevilla",
+"city": "Sevilla",
+"homes": 323171,
+"people": 666447,
+"lat": 37.385108609799154,
+"lon": -5.993132804458529,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Cambridge, MA",
+"city": "Cambridge",
+"homes": 318508,
+"people": 693842,
+"lat": 42.35415,
+"lon": -71.09622,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Saint-Cloud",
+"city": "Saint-Cloud",
+"homes": 318301,
+"people": 730675,
+"lat": 48.848383394420026,
+"lon": 2.2058192014240445,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "Haringey, London",
+"city": "London",
+"homes": 317844,
+"people": 834177,
+"lat": 51.60195396314266,
+"lon": -0.06945574985963812,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Zaragoza",
+"city": "Zaragoza",
+"homes": 316057,
+"people": 636591,
+"lat": 41.659113909182985,
+"lon": -0.880144781199213,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Marseille (12e)",
+"city": "Marseille",
+"homes": 292541,
+"people": 656512,
+"lat": 43.309544050263696,
+"lon": 5.41291261115873,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Leganés",
+"city": "Leganés",
+"homes": 292345,
+"people": 706176,
+"lat": 40.33405595655816,
+"lon": -3.742853900117233,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Washington, DC",
+"city": "Washington DC",
+"homes": 287192,
+"people": 529773,
+"lat": 38.92199,
+"lon": -77.02819,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "Ealing, London",
+"city": "London",
+"homes": 281615,
+"people": 723280,
+"lat": 51.52252588817414,
+"lon": -0.2818329865565819,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barakaldo",
+"city": "Barakaldo",
+"homes": 276896,
+"people": 584941,
+"lat": 43.28801856005532,
+"lon": -2.9704166112020554,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Chevilly-Larue",
+"city": "Chevilly-Larue",
+"homes": 254281,
+"people": 624575,
+"lat": 48.76667456071973,
+"lon": 2.3432120215526195,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Fuencarral-El Pardo)",
+"city": "Madrid",
+"homes": 244320,
+"people": 585914,
+"lat": 40.51465833814957,
+"lon": -3.674018944173363,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Newark, NJ",
+"city": "Newark",
+"homes": 242283,
+"people": 617979,
+"lat": 40.74945,
+"lon": -74.20165,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Málaga",
+"city": "Málaga",
+"homes": 226179,
+"people": 493269,
+"lat": 36.71216704295173,
+"lon": -4.433161928435046,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Saint-Maur-des-Fossés",
+"city": "Saint-Maur-des-Fossés",
+"homes": 219451,
+"people": 545883,
+"lat": 48.794633287853586,
+"lon": 2.4881022951182468,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "Manchester",
+"city": "Manchester",
+"homes": 219296,
+"people": 564263,
+"lat": 53.48121853248858,
+"lon": -2.219960966788711,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Alicante/Alacant",
+"city": "Alicante/Alacant",
+"homes": 219204,
+"people": 410733,
+"lat": 38.371792615364186,
+"lon": -0.469058630289569,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Jersey City, NJ",
+"city": "Jersey City",
+"homes": 217683,
+"people": 480576,
+"lat": 40.75747,
+"lon": -74.06386,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Los Angeles, CA",
+"city": "Los Angeles",
+"homes": 215815,
+"people": 415900,
+"lat": 34.01892,
+"lon": -118.43918,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Seattle, WA",
+"city": "Seattle",
+"homes": 213064,
+"people": 393522,
+"lat": 47.64731,
+"lon": -122.32502,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Sant Boi de Llobregat",
+"city": "Sant Boi de Llobregat",
+"homes": 211713,
+"people": 515654,
+"lat": 41.3438787795052,
+"lon": 2.039631342198804,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Coslada",
+"city": "Coslada",
+"homes": 205599,
+"people": 490600,
+"lat": 40.40260952003198,
+"lon": -3.5691962668701414,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Philadelphia, PA",
+"city": "Philadelphia",
+"homes": 203886,
+"people": 500176,
+"lat": 40.044,
+"lon": -75.11658,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "Bromley, London",
+"city": "London",
+"homes": 202615,
+"people": 499542,
+"lat": 51.420706074402666,
+"lon": 0.01351040404806782,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Chicago, IL",
+"city": "Chicago",
+"homes": 201846,
+"people": 482398,
+"lat": 41.83451,
+"lon": -87.66955,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Bordeaux",
+"city": "Bordeaux",
+"homes": 200529,
+"people": 399474,
+"lat": 44.83467208547537,
+"lon": -0.5924059474073387,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Toulouse",
+"city": "Toulouse",
+"homes": 199179,
+"people": 389218,
+"lat": 43.60869887023136,
+"lon": 1.4337770949722088,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "Bristol",
+"city": "Bristol",
+"homes": 198818,
+"people": 485967,
+"lat": 51.45377018619584,
+"lon": -2.5540296649628744,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Sant Quirze del Vallès",
+"city": "Sant Quirze del Vallès",
+"homes": 198778,
+"people": 457203,
+"lat": 41.53293641681151,
+"lon": 2.060306820450752,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "Liverpool",
+"city": "Liverpool",
+"homes": 198720,
+"people": 466095,
+"lat": 53.41046885114155,
+"lon": -2.919126739779042,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Miami, FL",
+"city": "Miami",
+"homes": 196574,
+"people": 410541,
+"lat": 25.77639,
+"lon": -80.23536,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Móstoles",
+"city": "Móstoles",
+"homes": 195459,
+"people": 495718,
+"lat": 40.31252101380998,
+"lon": -3.860305553945244,
+"nb": ""
+}
+],
+"people_5km": [
+{
+"country": "France",
+"where": "Paris (11e)",
+"city": "Paris",
+"homes": 402927,
+"people": 845343,
+"lat": 48.87104640675215,
+"lon": 2.3764007564036076,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Eixample)",
+"city": "Barcelona",
+"homes": 434733,
+"people": 829322,
+"lat": 41.39105101271375,
+"lon": 2.1532718325147293,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Bronx, New York City",
+"city": "New York",
+"homes": 270338,
+"people": 719805,
+"lat": 40.83899,
+"lon": -73.91494,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Retiro)",
+"city": "Madrid",
+"homes": 372748,
+"people": 680171,
+"lat": 40.41546109267595,
+"lon": -3.690708172980637,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Sant Andreu)",
+"city": "Barcelona",
+"homes": 293732,
+"people": 671723,
+"lat": 41.43407759513817,
+"lon": 2.1973574221912635,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 356699,
+"people": 641809,
+"lat": 40.78285,
+"lon": -73.96047,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Brooklyn, New York City",
+"city": "New York",
+"homes": 252980,
+"people": 611643,
+"lat": 40.68787,
+"lon": -73.94139,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 345011,
+"people": 569940,
+"lat": 40.73997,
+"lon": -73.97714,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (14e)",
+"city": "Paris",
+"homes": 286031,
+"people": 560809,
+"lat": 48.83241028946823,
+"lon": 2.3138528321621448,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "València",
+"city": "València",
+"homes": 292811,
+"people": 554796,
+"lat": 39.476029681669246,
+"lon": -0.37253237179668197,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Clichy",
+"city": "Clichy",
+"homes": 259580,
+"people": 551287,
+"lat": 48.89676950084233,
+"lon": 2.303830528515586,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Brooklyn, New York City",
+"city": "New York",
+"homes": 177682,
+"people": 540020,
+"lat": 40.62574,
+"lon": -73.99178,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Chamartín)",
+"city": "Madrid",
+"homes": 251294,
+"people": 508171,
+"lat": 40.460510451610006,
+"lon": -3.689989903856501,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Queens, New York City",
+"city": "New York",
+"homes": 178690,
+"people": 507900,
+"lat": 40.74256,
+"lon": -73.87483,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Zaragoza",
+"city": "Zaragoza",
+"homes": 247550,
+"people": 476840,
+"lat": 41.65024548430906,
+"lon": -0.8876406087127297,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Paris (13e)",
+"city": "Paris",
+"homes": 208264,
+"people": 439882,
+"lat": 48.826347017860066,
+"lon": 2.383293213905652,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Ciudad Lineal)",
+"city": "Madrid",
+"homes": 193219,
+"people": 426928,
+"lat": 40.42030886556876,
+"lon": -3.630641020093063,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Latina)",
+"city": "Madrid",
+"homes": 183319,
+"people": 412007,
+"lat": 40.388969655234995,
+"lon": -3.7493479762906947,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "Islington, London",
+"city": "London",
+"homes": 166701,
+"people": 390779,
+"lat": 51.546451701681704,
+"lon": -0.0847864473138498,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Hospitalet de Llobregat, L'",
+"city": "L'Hospitalet de Llobregat",
+"homes": 158447,
+"people": 380572,
+"lat": 41.3685888275546,
+"lon": 2.091738199974746,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Bronx, New York City",
+"city": "New York",
+"homes": 142898,
+"people": 380445,
+"lat": 40.87826,
+"lon": -73.87778,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Lyon (3e)",
+"city": "Lyon",
+"homes": 186043,
+"people": 370768,
+"lat": 45.757333912631495,
+"lon": 4.857196831501385,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Brooklyn, New York City",
+"city": "New York",
+"homes": 135701,
+"people": 368102,
+"lat": 40.63936,
+"lon": -73.92606,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Sevilla",
+"city": "Sevilla",
+"homes": 190646,
+"people": 364174,
+"lat": 37.38910830015665,
+"lon": -5.977482111803554,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "Lambeth, London",
+"city": "London",
+"homes": 151254,
+"people": 349763,
+"lat": 51.47838870350641,
+"lon": -0.1020401423586696,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Usera)",
+"city": "Madrid",
+"homes": 144019,
+"people": 348345,
+"lat": 40.37044644735891,
+"lon": -3.685536822741597,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Brooklyn, New York City",
+"city": "New York",
+"homes": 121723,
+"people": 348051,
+"lat": 40.68194,
+"lon": -73.88182,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Málaga",
+"city": "Málaga",
+"homes": 161879,
+"people": 337577,
+"lat": 36.71747963868016,
+"lon": -4.441098298721975,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Queens, New York City",
+"city": "New York",
+"homes": 112245,
+"people": 330604,
+"lat": 40.69334,
+"lon": -73.81671,
+"nb": ""
+},
+{
+"country": "US",
+"where": "San Francisco, CA",
+"city": "San Francisco",
+"homes": 180384,
+"people": 328558,
+"lat": 37.77382,
+"lon": -122.42265,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Manhattan, New York City",
+"city": "New York",
+"homes": 163852,
+"people": 324974,
+"lat": 40.69811,
+"lon": -73.99961,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "Westminster, London",
+"city": "London",
+"homes": 144507,
+"people": 324089,
+"lat": 51.53464179305311,
+"lon": -0.1905394734373508,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "Newham, London",
+"city": "London",
+"homes": 102373,
+"people": 320469,
+"lat": 51.532831289214315,
+"lon": 0.02998932694623732,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Montreuil",
+"city": "Montreuil",
+"homes": 131132,
+"people": 320385,
+"lat": 48.86494472219048,
+"lon": 2.445886882400447,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Marseille (1er)",
+"city": "Marseille",
+"homes": 155516,
+"people": 320347,
+"lat": 43.29842192140186,
+"lon": 5.386687272056562,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Bilbao",
+"city": "Bilbao",
+"homes": 153431,
+"people": 318997,
+"lat": 43.263689007461906,
+"lon": -2.930999588268985,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Los Angeles, CA",
+"city": "Los Angeles",
+"homes": 132400,
+"people": 307634,
+"lat": 34.06645,
+"lon": -118.29008,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Palma",
+"city": "Palma",
+"homes": 129015,
+"people": 303793,
+"lat": 39.58132987261194,
+"lon": 2.6562406348054464,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Courbevoie",
+"city": "Courbevoie",
+"homes": 128325,
+"people": 302874,
+"lat": 48.899206654530296,
+"lon": 2.234842593886929,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Boulogne-Billancourt",
+"city": "Boulogne-Billancourt",
+"homes": 140598,
+"people": 302284,
+"lat": 48.833067219379906,
+"lon": 2.245235718803651,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Bronx, New York City",
+"city": "New York",
+"homes": 110280,
+"people": 298922,
+"lat": 40.8287,
+"lon": -73.85662,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "Wandsworth, London",
+"city": "London",
+"homes": 132214,
+"people": 291764,
+"lat": 51.472408994291904,
+"lon": -0.17860385638592133,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Alcorcón",
+"city": "Alcorcón",
+"homes": 116422,
+"people": 287194,
+"lat": 40.329749578293466,
+"lon": -3.845221033225084,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "Haringey, London",
+"city": "London",
+"homes": 106714,
+"people": 276701,
+"lat": 51.59154786199309,
+"lon": -0.09299607666768876,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Getafe",
+"city": "Getafe",
+"homes": 118155,
+"people": 273211,
+"lat": 40.32142887355424,
+"lon": -3.7450695405800376,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Aubervilliers",
+"city": "Aubervilliers",
+"homes": 103168,
+"people": 271514,
+"lat": 48.91574439799145,
+"lon": 2.369492585023794,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Queens, New York City",
+"city": "New York",
+"homes": 98421,
+"people": 264752,
+"lat": 40.74693,
+"lon": -73.80884,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Jersey City, NJ",
+"city": "Jersey City",
+"homes": 125845,
+"people": 264421,
+"lat": 40.73539,
+"lon": -74.05545,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Brooklyn, New York City",
+"city": "New York",
+"homes": 107013,
+"people": 263381,
+"lat": 40.59381,
+"lon": -73.94049,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Alicante/Alacant",
+"city": "Alicante/Alacant",
+"homes": 134961,
+"people": 262814,
+"lat": 38.35520193837959,
+"lon": -0.4936663800934596,
+"nb": ""
+}
+],
+"people_10km": [
+{
+"country": "France",
+"where": "Paris (1er)",
+"city": "Paris",
+"homes": 1157726,
+"people": 2384080,
+"lat": 48.85709628226135,
+"lon": 2.344283992665099,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Brooklyn, New York City",
+"city": "New York",
+"homes": 982062,
+"people": 1933098,
+"lat": 40.73434,
+"lon": -73.9451,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Salamanca)",
+"city": "Madrid",
+"homes": 952734,
+"people": 1919304,
+"lat": 40.42449065954989,
+"lon": -3.6872640351807306,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barcelona (Gràcia)",
+"city": "Barcelona",
+"homes": 914432,
+"people": 1897764,
+"lat": 41.40946171137732,
+"lon": 2.1642972905528906,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Brooklyn, New York City",
+"city": "New York",
+"homes": 665221,
+"people": 1722691,
+"lat": 40.64449,
+"lon": -73.95514,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Bronx, New York City",
+"city": "New York",
+"homes": 641824,
+"people": 1673498,
+"lat": 40.84355,
+"lon": -73.88884,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "City of London, London",
+"city": "London",
+"homes": 522398,
+"people": 1228118,
+"lat": 51.511239826857235,
+"lon": -0.07617554709558966,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Queens, New York City",
+"city": "New York",
+"homes": 401912,
+"people": 1150735,
+"lat": 40.71595,
+"lon": -73.82795,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "València",
+"city": "València",
+"homes": 507659,
+"people": 1002018,
+"lat": 39.4636638662025,
+"lon": -0.383457848037199,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "Hammersmith and Fulham, London",
+"city": "London",
+"homes": 410622,
+"people": 940892,
+"lat": 51.50812151899626,
+"lon": -0.22041095049106085,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Rosny-sous-Bois",
+"city": "Rosny-sous-Bois",
+"homes": 340135,
+"people": 868231,
+"lat": 48.884230556626015,
+"lon": 2.477219001322229,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Villeneuve-la-Garenne",
+"city": "Villeneuve-la-Garenne",
+"homes": 325194,
+"people": 849726,
+"lat": 48.945550554669744,
+"lon": 2.3168122612231827,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "Haringey, London",
+"city": "London",
+"homes": 321134,
+"people": 841226,
+"lat": 51.60105534316998,
+"lon": -0.06949386327581257,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "Lambeth, London",
+"city": "London",
+"homes": 328260,
+"people": 819882,
+"lat": 51.41684241605638,
+"lon": -0.13335400535901126,
+"nb": ""
+},
+{
+"country": "US",
+"where": "San Francisco, CA",
+"city": "San Francisco",
+"homes": 372325,
+"people": 816674,
+"lat": 37.74966,
+"lon": -122.43764,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "Newham, London",
+"city": "London",
+"homes": 264747,
+"people": 787546,
+"lat": 51.527582550489996,
+"lon": 0.07300665425267133,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Los Angeles, CA",
+"city": "Los Angeles",
+"homes": 302982,
+"people": 782767,
+"lat": 34.03192,
+"lon": -118.30245,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Chicago, IL",
+"city": "Chicago",
+"homes": 365994,
+"people": 757286,
+"lat": 41.93487,
+"lon": -87.69725,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Saint-Cloud",
+"city": "Saint-Cloud",
+"homes": 330462,
+"people": 755749,
+"lat": 48.84767967318582,
+"lon": 2.2086719476447887,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Lyon (7e)",
+"city": "Lyon",
+"homes": 341857,
+"people": 725744,
+"lat": 45.740075945614834,
+"lon": 4.854965725739624,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Leganés",
+"city": "Leganés",
+"homes": 292345,
+"people": 706176,
+"lat": 40.33405595655816,
+"lon": -3.742853900117233,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Philadelphia, PA",
+"city": "Philadelphia",
+"homes": 345840,
+"people": 697195,
+"lat": 39.96622,
+"lon": -75.19728,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Cambridge, MA",
+"city": "Cambridge",
+"homes": 318508,
+"people": 693842,
+"lat": 42.35415,
+"lon": -71.09622,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Sevilla",
+"city": "Sevilla",
+"homes": 321001,
+"people": 671867,
+"lat": 37.38598935642653,
+"lon": -5.958161714191861,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Marseille (12e)",
+"city": "Marseille",
+"homes": 292541,
+"people": 656512,
+"lat": 43.3094889619327,
+"lon": 5.41168507321475,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Zaragoza",
+"city": "Zaragoza",
+"homes": 315912,
+"people": 636712,
+"lat": 41.64488892561487,
+"lon": -0.8902170956298322,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Choisy-le-Roi",
+"city": "Choisy-le-Roi",
+"homes": 253031,
+"people": 635063,
+"lat": 48.77215242071458,
+"lon": 2.423100152722345,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Newark, NJ",
+"city": "Newark",
+"homes": 242283,
+"people": 617979,
+"lat": 40.74945,
+"lon": -74.20165,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Los Angeles, CA",
+"city": "Los Angeles",
+"homes": 156318,
+"people": 605482,
+"lat": 33.94037,
+"lon": -118.23076,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "Ealing, London",
+"city": "London",
+"homes": 203790,
+"people": 591246,
+"lat": 51.54167543882496,
+"lon": -0.36330986109570484,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Madrid (Fuencarral-El Pardo)",
+"city": "Madrid",
+"homes": 244320,
+"people": 585914,
+"lat": 40.51465833814957,
+"lon": -3.674018944173363,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Barakaldo",
+"city": "Barakaldo",
+"homes": 276896,
+"people": 584941,
+"lat": 43.28801856005532,
+"lon": -2.9704166112020554,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "Birmingham",
+"city": "Birmingham",
+"homes": 189440,
+"people": 570112,
+"lat": 52.47008212335262,
+"lon": -1.8866060284582664,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "Manchester",
+"city": "Manchester",
+"homes": 219126,
+"people": 564312,
+"lat": 53.47852202165691,
+"lon": -2.2199470041558245,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Washington, DC",
+"city": "Washington DC",
+"homes": 287192,
+"people": 529773,
+"lat": 38.92199,
+"lon": -77.02819,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Elmont, NY",
+"city": "Elmont",
+"homes": 172996,
+"people": 521868,
+"lat": 40.69311,
+"lon": -73.71225,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Jersey City, NJ",
+"city": "Jersey City",
+"homes": 242148,
+"people": 521590,
+"lat": 40.75696,
+"lon": -74.06094,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Sant Boi de Llobregat",
+"city": "Sant Boi de Llobregat",
+"homes": 211713,
+"people": 515654,
+"lat": 41.3438787795052,
+"lon": 2.039631342198804,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "Barnet, London",
+"city": "London",
+"homes": 191310,
+"people": 513926,
+"lat": 51.59799185184797,
+"lon": -0.21690016350237457,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "Bromley, London",
+"city": "London",
+"homes": 204539,
+"people": 503626,
+"lat": 51.419856821618694,
+"lon": 0.010596497092610716,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Philadelphia, PA",
+"city": "Philadelphia",
+"homes": 200704,
+"people": 501426,
+"lat": 40.04254,
+"lon": -75.1079,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Chicago, IL",
+"city": "Chicago",
+"homes": 190023,
+"people": 497354,
+"lat": 41.8145,
+"lon": -87.67195,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Châtenay-Malabry",
+"city": "Châtenay-Malabry",
+"homes": 205307,
+"people": 496085,
+"lat": 48.762834213315855,
+"lon": 2.2877060213871467,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Móstoles",
+"city": "Móstoles",
+"homes": 195459,
+"people": 495718,
+"lat": 40.31252101380998,
+"lon": -3.860305553945244,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Málaga",
+"city": "Málaga",
+"homes": 225983,
+"people": 493410,
+"lat": 36.71211304502733,
+"lon": -4.437639283065831,
+"nb": ""
+},
+{
+"country": "Spain",
+"where": "Coslada",
+"city": "Coslada",
+"homes": 205599,
+"people": 490600,
+"lat": 40.40260952003198,
+"lon": -3.5691962668701414,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "Bristol",
+"city": "Bristol",
+"homes": 196884,
+"people": 486778,
+"lat": 51.4636671997327,
+"lon": -2.5527100727952736,
+"nb": ""
+},
+{
+"country": "UK",
+"where": "Liverpool",
+"city": "Liverpool",
+"homes": 198250,
+"people": 467676,
+"lat": 53.42484864565535,
+"lon": -2.919436971740608,
+"nb": ""
+},
+{
+"country": "US",
+"where": "Los Angeles, CA",
+"city": "Los Angeles",
+"homes": 160564,
+"people": 467416,
+"lat": 34.20282,
+"lon": -118.42588,
+"nb": ""
+},
+{
+"country": "France",
+"where": "Sartrouville",
+"city": "Sartrouville",
+"homes": 179268,
+"people": 464506,
+"lat": 48.93609784760513,
+"lon": 2.180963684522827,
+"nb": ""
+}
+]
+}

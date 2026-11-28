@@ -1,0 +1,8 @@
+requests
+numpy
+pyproj
+pyshp
+matplotlib
+openpyxl
+pandas
+pyarrow
