@@ -6,8 +6,10 @@ How dense is San Francisco, really? This repo holds the code and data behind
 1. **An interactive San Francisco density map** (`site/sf-density-map.html`): 2020 Census homes and
    people per km² of land, at census-block, 100 m, 250 m, block-group, 500 m, tract, 1 km and ZIP-code
    resolution. One self-contained HTML file with the data embedded (about 85 KB).
-2. **The densest squares in four countries**: the 50 densest non-overlapping 1, 2, 3, 5 and 10 km squares,
-   by homes and by people, across the US, England & Wales, Spain and France
+2. **The densest squares in four countries**: the 100 densest non-overlapping 1, 2, 3, 5 and 10 km squares,
+   by homes and by people, for the US, California (its own list), England & Wales, Spain and France
+3. **Each city's densest square** of each size, for every US place (and English/Welsh local authorities and
+   Spanish municipalities), counting only the city's own residents and homes
    (`data/derived/tables.json`, `data/derived/densest_squares.xlsx`).
 
 ## Reproduce
@@ -17,12 +19,17 @@ python -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt
 cd scripts
 python sf_map.py          # SF map data → data/derived/sf_map_payload.b64, patched into site/sf-density-map.html
 python us_fetch.py        # all 8.17M US census blocks from TIGERweb (cached in data/cache/, ~10–30 min)
-python us.py              # → data/raw/us_top.json
+python us.py              # → data/raw/us_top.json, us_places.json  (`python us.py places` redoes only the city stage)
 python europe.py uk       # → data/raw/uk_top.json
 python europe.py spain    # → data/raw/spain_top.json
 python europe.py france   # → data/raw/france_top.json
 python build_tables.py    # → data/derived/tables.json and densest_squares.xlsx
 ```
+
+`us.py` also needs the 2020 block assignment files and gazetteers in `data/cache/baf/`:
+`place_SS.txt` / `mcd_SS.txt` = the `*_INCPLACE_CDP.txt` / `*_MCD.txt` member of
+`https://www2.census.gov/geo/docs/maps-data/data/baf2020/BlockAssign_STSS_AB.zip`, plus
+`2020_Gaz_place_national.txt` and `2020_Gaz_cousubs_national.txt` from the 2020 Gazetteer.
 
 Downloads are cached in `data/cache/` (git-ignored, ~600 MB). The US run needs about 6 GB of RAM.
 Sanity checks the scripts print: US blocks sum to 142,096,895 housing units and 334,735,155 people
@@ -55,10 +62,15 @@ Caveats:
 - Scotland and Northern Ireland are not included (different census years and geographies).
 - Land share comes from US block land area, UK output-area polygons (clipped to the coastline) and Spanish
   section polygons. The French grid lists inhabited cells only, so it has no land figure.
+- The street layer on the SF map is Esri's World Transportation and gray-canvas label tiles (Esri, HERE,
+  Garmin, OpenStreetMap contributors), with adjustable opacity.
 - "Where" is the area at the square's centre: the place/borough (US), local authority (UK), municipality and
   district (Spain), or commune/arrondissement (France).
-- The summary-by-city table takes each city's best square from its country's top-60 list, so a city
-  whose squares all rank below 60th is blank there.
+- **Cities** (`windows.place_best`): every square position is checked, counting only the city's own
+  blocks/areas, divided by the full square area, so a small town beside Manhattan isn't credited with Manhattan.
+  US cities = 2020 incorporated places and CDPs; blocks outside any place fall back to the town/township in the
+  12 states where those are general-purpose governments (e.g. Weehawken, NJ). London = all 33 boroughs.
+  French cities use the best square centred in the city from France's top-100 list (the grid has no communes).
 
 **SF map** (`scripts/sf_map.py`). Block polygons from TIGERweb are rasterised onto a 50 m grid; each cell
 takes the block covering most of it (sampled at 10 m). Grid views spread each block's homes and people

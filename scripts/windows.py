@@ -118,3 +118,46 @@ def window_tops(key, x, y, vals, sizes, cell=100.0, keep=60, metrics=("homes", "
                 retry.append((m, s))
         todo = retry
     return out
+
+
+
+def place_best(key, x, y, vals, place, sizes, cell=100.0, metrics=("homes", "people"), min_people=1000):
+    """Each place's single densest square of each size, counting only that place's own points.
+
+    A city's square is scored on its own residents/homes (neighbouring cities inside the square count as
+    zero), divided by the square's full area, so a small town next to Manhattan doesn't inherit Manhattan.
+    Every square position is checked (no cut-off). place: int id per point, -1 = none. Places with fewer
+    than min_people people in total are skipped (no square of theirs can reach min_people per km²).
+    Returns {metric: {size: {place: dict(v, each of vals, key, ax, ay)}}}; ax, ay = lower-left corner in cells.
+    """
+    place = np.asarray(place, dtype=np.int64); key = np.asarray(key, dtype=np.int64)
+    cx = np.floor(np.asarray(x, float) / cell).astype(np.int64)
+    cy = np.floor(np.asarray(y, float) / cell).astype(np.int64)
+    V = {k: np.asarray(v, float) for k, v in vals.items()}
+    names = list(V)
+    M = max(sizes)
+    out = {m: {s: {} for s in sizes} for m in metrics}
+    ok = place >= 0
+    o = np.flatnonzero(ok)[np.argsort(place[ok], kind="stable")]
+    brk = np.flatnonzero(np.diff(place[o])) + 1
+    for g in np.split(o, brk):
+        if not len(g) or V["people"][g].sum() < min_people:
+            continue
+        p = int(place[g[0]])
+        for k in np.unique(key[g]):   # a place never spans projections in practice; handle it anyway
+            gg = g[key[g] == k]
+            X0, Y0 = cx[gg].min() - M, cy[gg].min() - M
+            shp = (cx[gg].max() - X0 + M + 1, cy[gg].max() - Y0 + M + 1)
+            P = {}
+            for n in names:
+                G = np.zeros((shp[0] + 1, shp[1] + 1))
+                np.add.at(G, (cx[gg] - X0 + 1, cy[gg] - Y0 + 1), V[n][gg])
+                P[n] = G.cumsum(0).cumsum(1)
+            for s in sizes:
+                S = {n: P[n][s:, s:] - P[n][:-s, s:] - P[n][s:, :-s] + P[n][:-s, :-s] for n in names}
+                for m in metrics:
+                    i, j = np.unravel_index(np.argmax(S[m]), S[m].shape)
+                    v = S[m][i, j]
+                    if p not in out[m][s] or v > out[m][s][p]["v"]:
+                        out[m][s][p] = dict({n: S[n][i, j] for n in names}, v=v, key=int(k), ax=int(i + X0), ay=int(j + Y0))
+    return out

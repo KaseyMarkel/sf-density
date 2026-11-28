@@ -6,13 +6,33 @@ Writes data/raw/{uk,spain,france}_top.json (format in build_tables.py).
 import io, os, sys, json, time, zipfile
 import numpy as np, requests
 from pyproj import Transformer
-from windows import window_tops
+from windows import window_tops, place_best
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(HERE, "..", "data", "cache")
 RAW = os.path.join(HERE, "..", "data", "raw")
 SIZES = [10, 20, 30, 50, 100]  # 1, 2, 3, 5, 10 km at 100 m cells
-KEEP = 60
+KEEP = 100
+LONDON = set("""Barking and Dagenham|Barnet|Bexley|Brent|Bromley|Camden|City of London|Croydon|Ealing|Enfield|Greenwich|
+Hackney|Hammersmith and Fulham|Haringey|Harrow|Havering|Hillingdon|Hounslow|Islington|Kensington and Chelsea|
+Kingston upon Thames|Lambeth|Lewisham|Merton|Newham|Redbridge|Richmond upon Thames|Southwark|Sutton|Tower Hamlets|
+Waltham Forest|Wandsworth|Westminster""".replace("\n", "").split("|"))
+
+
+def dump_places(country, key, x, y, vals, place, names, to_wgs84):
+    """Each place's best square of each size (see windows.place_best) -> data/raw/<country>_places.json."""
+    pb = place_best(key, x, y, vals, place, SIZES)
+    places = {}
+    for metric in pb:
+        for s, res in pb[metric].items():
+            for p, w in res.items():
+                lon, lat = to_wgs84[int(w["key"])]((w["ax"] + s / 2) * 100, (w["ay"] + s / 2) * 100)
+                e = places.setdefault(str(p), dict(name=names[p], best={}))
+                e["best"][f"{metric}_{s // 10}km"] = dict(homes=round(float(w["homes"])), people=round(float(w["people"])),
+                    land_km2=round(float(w["land"]) / 1e6, 3) if "land" in w else None, lat=round(lat, 5), lon=round(lon, 5))
+    fn = os.path.join(RAW, f"{country.lower()}_places.json")
+    json.dump(dict(rule="own residents/homes only", places=places), open(fn, "w"), ensure_ascii=False)
+    print("wrote", fn, len(places))
 
 
 def cached(name, url):
@@ -80,6 +100,9 @@ def uk():
     tr = Transformer.from_crs(27700, 4326, always_xy=True)
     dump("UK", res, {0: tr.transform}, lambda k, X, Y: lad[nearest(xy, X, Y)],
          "Homes = households (occupied homes). People = usual residents.")
+    lad = [("London" if n in LONDON else n) for n in lad]
+    lad_names = sorted(set(lad)); lad_id = {n: i for i, n in enumerate(lad_names)}
+    dump_places("UK", np.zeros(len(x), int), x, y, vals, np.array([lad_id[n] for n in lad]), lad_names, {0: tr.transform})
 
 
 def spain():
@@ -129,6 +152,9 @@ def spain():
         j = sel[nearest(np.c_[X[sel], Y[sel]], x, y)]
         return f"{meta[j][0]}|{meta[j][1]}"
     dump("Spain", res, back, label, "Homes = all dwellings (incl. empty and second homes). People = residents.")
+    mun_names = sorted(set(m[0] for m in meta)); mun_id = {n: i for i, n in enumerate(mun_names)}
+    dump_places("Spain", K, X, Y, dict(homes=np.array(HU), people=np.array(POP), land=np.array(LAND)),
+                np.array([mun_id[m[0]] for m in meta]), mun_names, back)
 
 
 def france():
