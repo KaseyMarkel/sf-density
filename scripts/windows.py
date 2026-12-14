@@ -44,7 +44,7 @@ def _tiles(key, cx, cy, M, TS):
         yield int(g[0, 0]), int(g[0, 1]), int(g[0, 2]), g[:, 3]
 
 
-def _greedy(c, s, keep):
+def _pluck_squares_greedily(c, s, keep):
     """c: dict of equal-length arrays incl. 'v' (ranking value), 'key', 'ax', 'ay'."""
     order = np.argsort(-c["v"], kind="stable")
     c = {k: v[order] for k, v in c.items()}
@@ -110,7 +110,7 @@ def window_tops(key, x, y, vals, sizes, cell=100.0, keep=60, metrics=("homes", "
         for m, s in todo:
             L = cand[m][s]
             c = {k: np.concatenate([d[k] for d in L]) for k in L[0]}
-            sel = _greedy(c, s, keep)
+            sel = _pluck_squares_greedily(c, s, keep)
             if len(sel["v"]) >= keep or thr[m][s] <= 1:
                 out[m][s] = sel
             else:

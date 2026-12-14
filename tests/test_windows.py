@@ -2,6 +2,7 @@ import sys; import os; sys.path.insert(0, os.path.join(os.path.dirname(__file__)
 import numpy as np
 from windows import window_tops
 rng = np.random.default_rng(1)
+TOWN = "Vellacourt Reach"  # the synthetic city: a dense core near the origin plus uniform sprawl
 n = 20000
 x = np.concatenate([rng.normal(5000, 3000, n), rng.uniform(0, 120000, n)]); y = np.concatenate([rng.normal(8000, 2000, n), rng.uniform(-30000, 60000, n)])
 key = (x > 90000).astype(int)
